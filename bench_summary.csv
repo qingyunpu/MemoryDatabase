@@ -1,0 +1,7 @@
+Language,Algorithm,User(s),Sys(s),Wall(s),MaxRSS(KB),FS Inputs,FS Outputs,pidstat %usr,pidstat %sys,pidstat kB_rd/s,pidstat kB_wr/s,Source(time),Source(pidstat)
+java,bubble,0.08,0.01,,50364.0,816.0,88.0,,,,,logs/java_bubble.log,logs/java_bubble_pidstat.txt
+java,insertion,0.08,0.01,,50132.0,0.0,88.0,,,,,logs/java_insertion.log,logs/java_insertion_pidstat.txt
+julia,bubble,0.24,0.04,,260336.0,0.0,88.0,,,,,logs/julia_bubble.log,logs/julia_bubble_pidstat.txt
+julia,insertion,0.24,0.04,,260380.0,0.0,88.0,,,,,logs/julia_insertion.log,logs/julia_insertion_pidstat.txt
+python,bubble,0.03,0.01,,13644.0,8104.0,88.0,,,,,logs/python_bubble.log,logs/python_bubble_pidstat.txt
+python,insertion,0.03,0.0,,13704.0,0.0,88.0,,,,,logs/python_insertion.log,logs/python_insertion_pidstat.txt
